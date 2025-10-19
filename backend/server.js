@@ -22,6 +22,7 @@ app.use(cors());
 // Mount routers
 app.use('/api/recipes', require('./routes/recipes'));
 app.use('/api/external', require('./routes/external'));
+app.use('/api/algorithms', require('./routes/algorithms'));
 
 // Root route
 app.get('/', (req, res) => {
@@ -30,6 +31,7 @@ app.get('/', (req, res) => {
     version: '1.0.0',
     endpoints: {
       recipes: '/api/recipes',
+      external_apis: '/api/external',
       algorithms: '/api/algorithms (coming soon)',
       optimization: '/api/optimization (coming soon)',
     },
