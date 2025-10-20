@@ -6,7 +6,7 @@ const bubbleSort = require('../algorithms/sorting/bubbleSort');
 // @desc    Sort recipes using specified algorithm
 // @route   GET /api/algorithms/sort
 // @access  Public
-exports.sortRecipes = async (req, res) => {
+const sortRecipes = async (req, res) => {
   try {
     const { algorithm = 'merge', key = 'name', order = 'asc' } = req.query;
 
@@ -67,7 +67,7 @@ exports.sortRecipes = async (req, res) => {
 // @desc    Compare all sorting algorithms
 // @route   GET /api/algorithms/compare
 // @access  Public
-exports.compareAlgorithms = async (req, res) => {
+const compareAlgorithms = async (req, res) => {
   try {
     const { key = 'calories', order = 'asc', limit } = req.query;
 
@@ -147,7 +147,7 @@ exports.compareAlgorithms = async (req, res) => {
 // @desc    Get algorithm information
 // @route   GET /api/algorithms/info
 // @access  Public
-exports.getAlgorithmInfo = async (req, res) => {
+const getAlgorithmInfo = async (req, res) => {
   try {
     const algorithms = [
       {
